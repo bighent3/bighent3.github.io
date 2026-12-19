@@ -1,361 +1,332 @@
 <!DOCTYPE html>
 <html lang="en">
-<!-- To Things to add:
+<!-- Things to add:
     see more function on resume
     Protools Sound Software
     Unity Engine
     Bath Salt: Doctor, Backstage
     Mad Systems
     Kraft werk
-    Sasquatch Mountain-->
-    
+    Sasquatch Mountain -->
 <head>
-    <meta charset="UTF-8" />
-        <link rel="shortcut icon" type="x-icon" href="https://i.pinimg.com/474x/cd/3c/7a/cd3c7a377253d6a421b8131aa97395e6.jpg">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Henton Hailey-Marshall</title>
+    <meta name="description" content="Henton Hailey-Marshall: Director of Engineering & Technology at Miner's Landing / Pier 57. Software, hardware, quant and AI/ML projects.">
+    <meta name="theme-color" content="#131313">
+
+    <!-- Link preview when shared on LinkedIn, iMessage, Slack -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bighent3.github.io/">
+    <meta property="og:title" content="Henton Hailey-Marshall">
+    <meta property="og:description" content="Engineering, software and quantitative projects.">
+    <meta property="og:image" content="https://live.staticflickr.com/65535/54321913916_28f403e0c8_z.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" type="image/jpeg" href="https://i.pinimg.com/474x/cd/3c/7a/cd3c7a377253d6a421b8131aa97395e6.jpg">
+
+    <!-- Kumbh Sans was named in the CSS but never loaded; this loads it -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;600;700&display=swap">
+    <link rel="preconnect" href="https://live.staticflickr.com">
+
     <link rel="stylesheet" href="styles.css">
-    <link
-    rel="stylesheet" 
-    href="https://use.fontawesome.com/releases/v5.14.0/css/all.css" 
-    integrity="sha384-HzLeBuhoNPvSl5KYnjx0BT+WB0QEEqLprO+NBkkk5gbc67FTaL7XIGa2w1L0Xbgc" 
-    crossorigin="anonymous"/>
+    <link rel="stylesheet"
+          href="https://use.fontawesome.com/releases/v5.14.0/css/all.css"
+          integrity="sha384-HzLeBuhoNPvSl5KYnjx0BT+WB0QEEqLprO+NBkkk5gbc67FTaL7XIGa2w1L0Xbgc"
+          crossorigin="anonymous">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <!-- Navbar Section Commenting -->
-    <nav class="navbar">
+    <!-- Navbar -->
+    <nav class="navbar" aria-label="Main">
         <div class="navbar__container">
             <a href="#home" id="navbar__logo">Henton Hailey-Marshall</a>
-            <div class="navbar__toggle" id="mobile-menu">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </div>
-        <ul class="navbar__menu">
-            <li class="navbar__item">
-                <a href="#home" class="navbar__links"
-                 id="home-page">About Me</a>
-            </li>            
-            <li class="navbar__item">
-                <a href="#about" class="navbar__links"
-                 id="about-page">Education</a>
-            </li>
-            <li class="navbar__item">
-                <a href="#services" class="navbar__links"
-                 id="services-page">Experience</a>
-            </li>
-            <li class="navbar__item">
-                <a href="#gallery" class="navbar__links"
-                 id="Gallery">Gallery</a>
-            </li>
-            <li class="navbar__item">
-                <a href="Henton_Resume_QR.pdf" download class="navbar__links"
-                 id="Gallery">Resume</a>
-            </li>
-            <li class="navbar__item">
-                <a href="#projects" class="button"
-                 id="signup">View Projects</a>
-            </li>
-        </ul>
+            <button class="navbar__toggle" id="mobile-menu" type="button"
+                    aria-label="Open menu" aria-expanded="false" aria-controls="navbar-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="navbar__menu" id="navbar-menu">
+                <li class="navbar__item"><a href="#home" class="navbar__links">About Me</a></li>
+                <li class="navbar__item"><a href="#about" class="navbar__links">Education</a></li>
+                <li class="navbar__item"><a href="#services" class="navbar__links">Experience</a></li>
+                <li class="navbar__item"><a href="#gallery" class="navbar__links">Gallery</a></li>
+                <li class="navbar__item"><a href="Henton_Resume_QR.pdf" download class="navbar__links">Resume</a></li>
+                <li class="navbar__item navbar__item--btn"><a href="#projects" class="button">View Projects</a></li>
+            </ul>
         </div>
     </nav>
 
-    <!-- Resume Download Link -->
-<!-- <a href="Henton_Resume_QR.pdf" download>
-  <button>Download My Resume</button>
-</a> -->
-
-
-    <!-- Hero Section -->
-    <div class="hero" id="home">
+    <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
         <div class="hero__container">
             <div class="hero__img--container">
-                <img src="https://live.staticflickr.com/65535/54321913916_28f403e0c8_z.jpg" alt="Portrait of Henton Hailey-Marshall">
+                <img src="https://live.staticflickr.com/65535/54321913916_28f403e0c8_z.jpg"
+                     alt="Portrait of Henton Hailey-Marshall" width="640" height="640" fetchpriority="high">
             </div>
             <div class="hero__img--container">
-                <!-- <h1 class="hero__heading">About<span> -->
-                    <!-- <a href="https://www.linkedin.com/in/henton-hailey-marshall-b7452435/"> me</a></span></h1> -->
-                <!-- <p class="hero__description">Biography</p> -->
-                <!-- <h2>Software Engineer & Aspiring Quant</h2> -->
-                <p>A Software Engineer currently pursuing a Computer Engineering degree at the University of Washington, with prior degrees in Business 
-                    Management and Information Systems from the University of Pittsburgh. This academic background provided a strong foundation in data 
-                    analysis, project management, and business operations. Professional experience includes a software engineering internship at Miner’s 
-                    Landing/Pier 57, contributing to the development of projects utilizing C++, CSS, Dart, Express, Flask, Go, Flutter, HTML, Java, JavaScript, Node.js, Postgres SQL, Python, and SQL along with a number of frameworks. 
-                    Additionally, experience at Anning-Johnson Construction involved managing over $200 million in projects, with a focus on project 
-                    management, financial modeling, and engineering. Passionate about Artificial Intelligence, Machine Learning, Robotics, Quantitative Finance and 
-                    Algorithmic Trading, having placed near the top in the IMC Prosperity Algorithmic Trading Competition. As an active member of the UW 
-                    Algorithmic Trading, Corporate Banking & Software Engineering Career Club, skills are continuously developed to bridge the gap between 
+                <p>A Software Engineer currently pursuing a Computer Engineering degree at the University of Washington, with prior degrees in Business
+                    Management and Information Systems from the University of Pittsburgh. This academic background provided a strong foundation in data
+                    analysis, project management, and business operations. Professional experience includes a software engineering internship at Miner’s
+                    Landing/Pier 57, contributing to the development of projects utilizing C++, CSS, Dart, Express, Flask, Go, Flutter, HTML, Java, JavaScript, Node.js, PostgreSQL, Python, and SQL along with a number of frameworks.
+                    Additionally, experience at Anning-Johnson Construction involved managing over $200 million in projects, with a focus on project
+                    management, financial modeling, and engineering. Passionate about Artificial Intelligence, Machine Learning, Robotics, Quantitative Finance and
+                    Algorithmic Trading, having placed near the top in the IMC Prosperity Algorithmic Trading Competition. As an active member of the UW
+                    Algorithmic Trading, Corporate Banking &amp; Software Engineering Career Club, skills are continuously developed to bridge the gap between
                     technical and business expertise in future roles.</p>
-                <!-- <button class="main__btn"><a href="#">Explore</a></button> -->
             </div>
         </div>
-    </div>
+    </section>
 
-     <!-- About Section -->
-<div class="main" id="about">
-    <h1>Education</h1>
-    <div class="main__container">
-        <div class="main__img--container">
-            <img src="https://demographicperspectives.com/wp-content/uploads/2019/08/University-of-Washington-e1569276289826.jpg" alt="Image of University of Washington">
+    <!-- Partner logo ticker.
+         Logos: add each file to a /logos folder using the file name in data-logo.
+         Until a file exists, the company name shows as text. -->
+    <section class="partners" aria-label="Companies I've partnered with">
+        <p class="partners__title">Partnered with</p>
+        <div class="ticker">
+            <ul class="ticker__track">
+                <li><a href="https://www.nfl.com/" data-logo="logos/nfl.svg">NFL</a></li>
+                <li><a href="https://www.nbcsports.com/nfl" data-logo="logos/nbc.svg">NBC Sports</a></li>
+                <li><a href="https://garnerholteducationthroughimagination.com/garnerholt/" data-logo="logos/garner-holt.svg">Garner Holt Productions</a></li>
+                <li><a href="https://www.super78.com/" data-logo="logos/super78.svg">Super 78</a></li>
+                <li><a href="https://danielswoodland.com/" data-logo="logos/daniels-wood-land.svg">Daniels Wood Land</a></li>
+                <li><a href="https://www.vrcoaster.com/" data-logo="logos/vr-coaster.svg">VR Coaster</a></li>
+                <li><a href="https://www.kraftwerk.at/products/motion-technology/" data-logo="logos/kraftwerk.svg">Kraftwerk</a></li>
+                <li><a href="https://madsystems.com/" data-logo="logos/mad-systems.svg">Mad Systems</a></li>
+                <li><a href="https://lightswitch.net/" data-logo="logos/lightswitch.svg">Lightswitch</a></li>
+                <li><a href="https://www.yessian.com/" data-logo="logos/yessian.svg">Yessian Sound</a></li>
+                <li><a href="https://www.minerslanding.com/" data-logo="logos/miners-landing.svg">Miner's Landing</a></li>
+                <li><a href="https://anningjohnson.com/" data-logo="logos/anning-johnson.svg">Anning-Johnson</a></li>
+                <li><a href="https://www.gotgreenseattle.org/" data-logo="logos/got-green.svg">Got Green</a></li>
+                <li><span data-logo="logos/intercard.svg">Intercard</span></li>
+                <li><span data-logo="logos/toast.svg">Toast</span></li>
+            </ul>
         </div>
-        <div class="main__img--container">
-            <a href = "https://www.washington.edu/">
-                <h2>University of Washington</h2>
-                <!-- <p>Expected 2025</p> -->
-                    <p>- Computer Engineering</p>
-            </a>
-        </div>
-        <div class="main__img--container">
-            <a href ="https://www.pitt.edu/">
-                <h2>University of Pittsburgh</h2>
-                <!-- <p>Completed 2016</p> -->
-                <p>- Business Management</p>
-                <p>- Business Information Systems</p>
-            </a>
-        </div>
-        <div class="main__img--container">
-            <img src="https://i.etsystatic.com/6245917/r/il/7cb2e4/870606290/il_fullxfull.870606290_mab1.jpg" alt="Image of University of Pittsburgh">
-        </div>
-    </div>
-</div>
+    </section>
 
+    <!-- Education -->
+    <section class="main" id="about">
+        <h1>Education</h1>
+        <div class="main__container">
+            <div class="main__img--container">
+                <img src="https://demographicperspectives.com/wp-content/uploads/2019/08/University-of-Washington-e1569276289826.jpg"
+                     alt="University of Washington campus" loading="lazy" width="800" height="533">
+            </div>
+            <div class="main__img--container main__text">
+                <a href="https://www.washington.edu/">
+                    <h2>University of Washington</h2>
+                    <!-- <p>Expected 2025</p> -->
+                    <p>Computer Engineering</p>
+                </a>
+            </div>
+            <div class="main__img--container main__text">
+                <a href="https://www.pitt.edu/">
+                    <h2>University of Pittsburgh</h2>
+                    <!-- <p>Completed 2016</p> -->
+                    <p>Business Management</p>
+                    <p>Business Information Systems</p>
+                </a>
+            </div>
+            <div class="main__img--container">
+                <img src="https://i.etsystatic.com/6245917/r/il/7cb2e4/870606290/il_fullxfull.870606290_mab1.jpg"
+                     alt="University of Pittsburgh" loading="lazy" width="800" height="533">
+            </div>
+        </div>
+    </section>
 
-    <!-- Services Section -->
-    <div class="services" id="services">
+    <!-- Experience cards -->
+    <section class="services" id="services">
         <h1>Work Experience</h1>
         <div class="services__wrapper">
             <div class="services__card">
-                <!-- <img src="https://images.squarespace-cdn.com/content/v1/58c9f49846c3c4a643f3ed82/1550185852909-GFI1CHG9W4ZIGPXBDFI5/Seattle%2BGreat%2BWheel.jpg"> -->
-                <a href = "https://www.minerslanding.com/">
-                    <h2>Pier 57/Miner's Landing</h2>
-                </a>
+                <a href="https://www.minerslanding.com/"><h2>Pier 57/Miner's Landing</h2></a>
                 <p>Director of Engineering and Technology</p>
-                <div class="services__btn"><button><a href="#pier">See More</a></button></div>
+                <div class="services__btn"><a href="#pier">See More</a></div>
             </div>
             <div class="services__card1">
-                <a href = "https://anningjohnson.com/">
-                    <h2>Anning-Johnson</h2>
-                </a>
+                <a href="https://anningjohnson.com/"><h2>Anning-Johnson</h2></a>
                 <p>Project Manager / Engineer / Estimator</p>
-                <div class="services__btn"><a href="#estimator"><button>See More</a></button></div>
-            </div>    
+                <div class="services__btn"><a href="#estimator">See More</a></div>
+            </div>
             <div class="services__card2">
-                <a href = "https://anningjohnson.com/locations/seattle/">
-                    <h2>Anning-Johnson</h2>
-                </a>
+                <a href="https://anningjohnson.com/locations/seattle/"><h2>Anning-Johnson</h2></a>
                 <p>Utility Lead / Field Carpenter</p>
-                <div class="services__btn"><button><a href="#carpenter">See More</a></button></div>
+                <div class="services__btn"><a href="#carpenter">See More</a></div>
             </div>
             <div class="services__card3">
-                <a href = "https://www.gotgreenseattle.org/">
-                    <h2>Got Green</h2>
-                </a>
+                <a href="https://www.gotgreenseattle.org/"><h2>Got Green</h2></a>
                 <p>Green Analyst</p>
-                <div class="services__btn"><button><a href="#green">See More</a></button></div>
-            //</div>
-        </div>    
-    </div>
-</div>
-
-<!-- Features Section
-<div class="main" id="sign-up">]
-    <div class="main__container">
-        <div class="main__content">
-            <a href = "https://github.com/bighent3">
-            <h1>PLEASE VIEW PROJECTS</h1>
-            </a>
-            <h4>Software Engineering Projects</h4>
-            <h4>Quant Projects</h4>
-            <h4>Personal Projects</h4>
-            <button class="main__btn"><a href="#">Sign Up</a></button>
-        </div>
-        <div class="main__img--container">
-            <div class="/" id="/">
-                <img src="https://media.licdn.com/dms/image/v2/D5603AQE7dQFoi3LWiw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1674579403010?e=1731542400&v=beta&t=6BKEua6tjOC-b8QRMx4PT5TT6nExQFRd0DQd0idvE7I">
-                <i class="/"></i>
+                <div class="services__btn"><a href="#green">See More</a></div>
             </div>
         </div>
-    </div>
-</div> -->
+    </section>
 
-<div class="experience">
-    <div class="experience__pier" id="pier">
-        <h1><a href="https://www.minerslanding.com/">Miner’s Landing/Pier 57</a> </h1>
-        <h2>Director of Engineering & Technology: <span style="font-family: 'Courier New'; font-size: 40px;">Since 2026</span></h2>
-        <h2>Software Engineer / Hardware Engineer: <span style="font-family: 'Courier New'; font-size: 20px;">2024-2026</span></h2>
-        <p>-Programming Languages: Java, Python, R, SQL, HTML, CSS, WEM|Script, JavaScript, Ruby</p>
-        <p>-Partnered with <a href= "https://www.super78.com/">Super 78 </a>, <a href= "https://www.vrcoaster.com/">VR Coaster</a>, 
-            <a href="https://www.kraftwerk.at/products/motion-technology/">Kraftwerk</a>, <a href="https://madsystems.com/">Mad Systems </a>, 
-            <a href= "https://lightswitch.net/">Lightswitch</a>, <a href= "https://www.yessian.com/">Yessian Sound</a>, 
-            <a href= "https://danielswoodland.com/">Daniel's Wood Lands</a>, and 
-            <a href="https://garnerholteducationthroughimagination.com/garnerholt/">Garner Holt</a> 
-            to develop the first in the World fully immersive 4-D Virtual Reality ride called 
-            <a href="https://www.minerslanding.com/attractions/sasquatch-mountain">Sasquatch Mountain</a>
-        <p>-Partnered with NFL on NBC to produce Gameday footage</p>
-        <p>-Programmed Ferris Wheel to produce viral social media content</p>
-        <p>-Manage Sasquatch Mountain Social Media Presence</p>
-        <p>-Built Pirate's Plunder online Website and Application</p>
-        <p>Implemented and Installed Intercard Hardware</p>
-        <p>Troubleshooted Attraction Water Pressure Systems</p>
-        <p>Built onsite server</p>
-        <p>Programmed onsite ticketing kiosk</p>
-        <p>Developed ih-house Photo editing and production software</p>
-        <p>Developed maintenance documentation</p>
-        <p>Implemented and Installed Toast Hardware at Domestic and International locations</p>
-        <p>-Repaired Animatronic, Attraction and Arcade Hardware and Software
-        <p>-Utilized RESTful APIs, React, AWS, Node.js & MongoDB for web app development and deployment.</p>
-        <p>-Completed projects that required Frontend and Backend proficiency.</p>
-        <p>-Created Python Flask server and SQL database for maintaining applications in the backend.</p>
-        <p>-Utilized GIT for project collaboration, active in testing, security, project and database management</p>
-        <div>
-           <iframe width="560" height="315" src="https://www.youtube.com/embed/vBfQ4etS9WQ?si=YWpUH9uohkNr85yq" 
-           title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; 
-           gyroscope; picture-in-picture; web-share" 
-           referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        </div>,
-    </div>
-    <div class="experience__carpenter" id="carpenter">
-        <h1><a href="https://anningjohnson.com/locations/seattle/"> West Coast Tour Partners</a></h1>
-        <h2>Software Engineer</h2>
-        <p>-Utilized APIs, CSS, HTML, Javascript to build tour app</p>
-        <p>-Prototyped computer vision powered augmented reality games for immersive tourist experiences</p>
-        <p>-Designed full-stack system architecture, managing server deployments,, testing and security</p>
-        <p>-Developed tour logistics, routes, hardware and safety training programs</p>
-        <p>-Executed marketing plan via social media management (facebook, instagram, linkedin, tiktok, tripadvisor and youtube) with SE optimzed placements</p>
-        <p>-Content development for present products and upcoming game</p>
-    </div>
-        <div class="experience__pier" id="">
-        <h1><a href= "/">  OfficeRoux </a> </h1>.
-        <h2>Software & AI/ML Consultant (Founder)</h2>/
-                <!-- Resume Download Link -->
-<!-- <a href="Henton_Resume_QR.pdf" download>
-  <button>Download My Resume</button> -->
-<!-- </a> -->
-        <p>Small business consulting with emphasis on software development of web and mobile applications</p>
-        <p>-Provide software development and AI/ML consulting to small businesses, from web application design to deployment planning</p>
-        <p>-Developed client solutions for data-driven decision-making and workflow automation</p>
-        <p>Web Application Development includes the following task:</p>
-        <p>-Frontend design and development JavaScript, CSS, HTML</p>
-        <p>-Backend architecture design and development JavaScript, Node.js, Python</p>
-        <p>-Utilizing GIT for version control and collaboration</p>  
-        <p>-Initializing, updating, managing MongoDB database</p>
-        <p>-Loading product configurations</p>
-        <p>-Registering services</p>
-        <p>-Identifying cyber security threats, developing security protocols </p>
-        <p>-In process of developing plan to utilize cloud services for deployment and data storage.</p>
-        <p>-Business planning, marketing, forecast and administrative task</p>
-        <p>In early stage of developing machine learning engine to better serve customers</p>
-        <p>Will be available on Apple and Google stores in near future.</p>
-        <p>Additional details forthcoming at a later date</p>
-
-    <div class="experience__estimator" id="estimator">
-        <h1><a href="https://anningjohnson.com/"> Anning-Johnson Construction</a></h1>
-        <h2>Estimator / Project Manager / Project Engineer</h2>
-        <p>-Estimated over $200 million in project material/labor cost from plan sets and specifications</p>
-        <p>-Value Engineered architectural and structural details to yield winning, yet profitable projects</p>
-        <p>-Brainstormed, budgeted, and hosted client outings leading to future partnerships</p>
-        <p>-Analyzed subcontractor bids, awarded contracts, tracked construction milestones</p>
-        <p>-Reviewed, revised client contracts, negotiated changes in boiler plate and value</p>
-        <p>-Won government/union market recovery/subsidy awards to gain competitive edge</p>
-        <p>-Engineered and negotiated to solutions to return delayed projects to schedule</p>
-        <p>-Identified and priced plan set changes, tracked RFIs, negotiated additional payment
-        <p>-Engineered and negotiated to solutions to return delayed projects to schedule</p>
-        <p>-Utilized (Auto)CAD, BIM, Bluebeam, PlanGrid, On Center Quickbid/On Screen Takeoff software to compile digital bids/project changes</p>
-        <p>-Engineered and negotiated to solutions to return delayed projects to schedule</p>
-        <p>-Completed 100% of projects with profit of greater than budgeted</p>
-        <p>-Portfolio: <a href="https://www.hollandresidential.com/wa/seattle/kiara#section-1">Kiara Tower</a>, <a href="https://www.bxp.com/properties/madison-centre">Madison Centre</a>, Lululemon & <a href="https://www.varch.com/seattle">UBS Offices</a>, <a href="https://www.bellevuedowntown.com/go/lincoln-square-south">Lincoln Square Tower</a></p>
-    </div>
-    <div class="experience__carpenter" id="carpenter">
-        <h1><a href="https://anningjohnson.com/locations/seattle/"> Anning-Johnson Construction</a></h1>
-        <h2>IT / Utility Lead / Field Carpenter</h2>
-        <p>-Installed and maintained project technological infrastructure on active construction sites</p>
-        <p>-Directed and led team of 20+ Utility carpenters through project task list</p>
-        <p>-Inventoried, ordered, forecasted and received site equipment and materials</p>
-        <p>-Coordinated composite inter-team project meetings with clients and outside contractors</p>
-    </div>
-    <div class="experience__green" id="green">
-        <h1><a href="https://www.gotgreenseattle.org/"> Got Green</a></h1>
-        <h2>Green Analyst</h2>
-        <p>-Collaborated with <a href="https://vanjones.net/">Van Jones</a> Washington State Congress on behalf of a passed green jobs bill</p>
-        <p>-Spoke at local high/tech schools and community colleges to promote green technology</p>
-        <p>-Taught solar panel installation and home weatherization to college students</p>
-        <p> </p>
-        <p> </p>
-    </div>
-</div>
-
- <!-- Services Section -->
- <div class="services" id="gallery">
-
-
-    <h1> </h1>
-    <h1>Gallery</h1>
-     <section class="container">
-            <div class="slider-wrapper">
-                <div class="slider">
-                    <img id="slide-1" src="https://live.staticflickr.com/65535/54322139774_669cf4a935_z.jpg" alt="congress">
-                    <img id="slide-2" src="https://live.staticflickr.com/65535/54321016042_542d0112e3_z.jpg" alt="Van Jones">
-                    <img id="slide-3" src="https://live.staticflickr.com/65535/54321907546_ac1bba9c55_b.jpg" alt="Bellevue">
-                    <img id="slide-4" src="https://live.staticflickr.com/65535/54322136993_32206e9d9f_z.jpg" alt="Jones">
-                    <img id="slide-5" src="https://github.com/bighent3/bighent3.github.io/blob/main/img/0C48800F-.jpg?raw=true" alt="Measurements">
-                    <img id="slide-6" src="https://github.com/bighent3/bighent3.github.io/blob/main/img/28943DD4-.jpg?raw=true" alt="under wraps">
-                    <img id="slide-7" src="https://github.com/bighent3/bighent3.github.io/blob/main/img/4F7B9830-.png?raw=true" alt="Survey">
-                    <img id="slide-8" src="https://github.com/bighent3/bighent3.github.io/blob/main/img/8B28BD20-.png?raw=true" alt="Dolly Parton">
-                    <img id="slide-9" src="https://github.com/bighent3/bighent3.github.io/blob/main/img/A44174E3-.jpg?raw=true" alt="NFL on NBC">
-                    <img id="slide-10" src="https://github.com/bighent3/bighent3.github.io/blob/main/img/B76D7061-.png?raw=true" alt="Original Sign">
-                    <img id="slide-11" src="https://github.com/bighent3/bighent3.github.io/blob/main/img/B8A0E143-.png?raw=true" alt="AI Render">
-                    <img id="slide-12" src="https://github.com/bighent3/bighent3.github.io/blob/main/img/DC5810A2-.jpg?raw=true" alt="Broken Animatronic">
-                    <img id="slide-13" src="https://github.com/bighent3/bighent3.github.io/blob/main/img/DE4E4116-.png?raw=true" alt="Seven Foot">
-                    <img id="slide-14" src="https://github.com/bighent3/bighent3.github.io/blob/main/img/IMG_0108.jpg?raw=true" alt="Top of the Wheel">
-                </div>
-                <div class="slider-nav">
-                    <a href="#slide-1"></a>
-                    <a href="#slide-2"></a>
-                    <a href="#slide-3"></a>
-                    <a href="#slide-4"></a>
-                    <a href="#slide-5"></a>
-                    <a href="#slide-6"></a>
-                    <a href="#slide-7"></a>
-                    <a href="#slide-8"></a>
-                    <a href="#slide-9"></a>
-                    <a href="#slide-10"></a>
-                    <a href="#slide-11"></a>
-                    <a href="#slide-12"></a>
-                    <a href="#slide-13"></a>
-                    <a href="#slide-14"></a>
-                </div>
+    <!-- Experience details -->
+    <section class="experience">
+        <article class="experience__pier" id="pier">
+            <h1><a href="https://www.minerslanding.com/">Miner’s Landing/Pier 57</a></h1>
+            <h2>Director of Engineering &amp; Technology <span class="date">Since 2026</span></h2>
+            <h2>Software Engineer / Hardware Engineer <span class="date">2024–2026</span></h2>
+            <ul>
+                <li>Programming Languages: Java, Python, R, SQL, HTML, CSS, WEM|Script, JavaScript, Ruby</li>
+                <li>Partnered with <a href="https://www.super78.com/">Super 78</a>, <a href="https://www.vrcoaster.com/">VR Coaster</a>,
+                    <a href="https://www.kraftwerk.at/products/motion-technology/">Kraftwerk</a>, <a href="https://madsystems.com/">Mad Systems</a>,
+                    <a href="https://lightswitch.net/">Lightswitch</a>, <a href="https://www.yessian.com/">Yessian Sound</a>,
+                    <a href="https://danielswoodland.com/">Daniels Wood Land</a>, and
+                    <a href="https://garnerholteducationthroughimagination.com/garnerholt/">Garner Holt</a>
+                    to develop the world's first fully immersive 4-D Virtual Reality ride,
+                    <a href="https://www.minerslanding.com/attractions/sasquatch-mountain">Sasquatch Mountain</a></li>
+                <li>Partnered with NFL on NBC to produce Gameday footage</li>
+                <li>Programmed Ferris Wheel to produce viral social media content</li>
+                <li>Manage Sasquatch Mountain social media presence</li>
+                <li>Built Pirate's Plunder online website and application</li>
+                <li>Implemented and installed Intercard hardware</li>
+                <li>Troubleshot attraction water pressure systems</li>
+                <li>Built onsite server</li>
+                <li>Programmed onsite ticketing kiosk</li>
+                <li>Developed in-house photo editing and production software</li>
+                <li>Developed maintenance documentation</li>
+                <li>Implemented and installed Toast hardware at domestic and international locations</li>
+                <li>Repaired animatronic, attraction and arcade hardware and software</li>
+                <li>Utilized RESTful APIs, React, AWS, Node.js &amp; MongoDB for web app development and deployment</li>
+                <li>Completed projects that required frontend and backend proficiency</li>
+                <li>Created Python Flask server and SQL database for maintaining applications in the backend</li>
+                <li>Utilized Git for project collaboration; active in testing, security, project and database management</li>
+            </ul>
+            <div class="video">
+                <iframe src="https://www.youtube-nocookie.com/embed/vBfQ4etS9WQ"
+                        title="Sasquatch Mountain video" loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
-        </section>
+        </article>
 
-    <!-- <div class="services__wrapper">
-        <div class="services__card4">
-        </div>
-        <div class="services__card5">
-        </div>    
-        <div class="services__card6">
-        </div>
-        <div class="services__card7">
-        </div>
-    </div>     -->
-</div>
+        <article class="experience__carpenter" id="wctp">
+            <h1><a href="https://github.com/bighent3/ShopApp">West Coast Tour Partners</a></h1>
+            <h2>Software Engineer</h2>
+            <ul>
+                <li>Utilized APIs, CSS, HTML, JavaScript to build tour app</li>
+                <li>Prototyped computer vision powered augmented reality games for immersive tourist experiences</li>
+                <li>Designed full-stack system architecture, managing server deployments, testing and security</li>
+                <li>Developed tour logistics, routes, hardware and safety training programs</li>
+                <li>Executed marketing plan via social media management (Facebook, Instagram, LinkedIn, TikTok, Tripadvisor and YouTube) with SEO-optimized placements</li>
+                <li>Content development for present products and upcoming game</li>
+            </ul>
+        </article>
 
-<!-- Footer Section -->
-<div class="footer__container">
-    <div class="footer__links">
-        <div class="footer__link--wrapper">
-            <div class="footer__link--items"  id="projects">
+        <article class="experience__pier" id="officeroux">
+            <h1>OfficeRoux</h1>
+            <h2>Software &amp; AI/ML Consultant (Founder)</h2>
+            <p>Small business consulting with emphasis on software development of web and mobile applications</p>
+            <ul>
+                <li>Provide software development and AI/ML consulting to small businesses, from web application design to deployment planning</li>
+                <li>Developed client solutions for data-driven decision-making and workflow automation</li>
+                <li>Business planning, marketing, forecasting and administrative tasks</li>
+                <li>In early stage of developing a machine learning engine to better serve customers</li>
+            </ul>
+            <p>Web application development includes:</p>
+            <ul>
+                <li>Frontend design and development: JavaScript, CSS, HTML</li>
+                <li>Backend architecture design and development: JavaScript, Node.js, Python</li>
+                <li>Git for version control and collaboration</li>
+                <li>Initializing, updating and managing MongoDB databases</li>
+                <li>Loading product configurations and registering services</li>
+                <li>Identifying cyber security threats and developing security protocols</li>
+                <li>Planning cloud services for deployment and data storage</li>
+            </ul>
+            <p>Will be available on the Apple and Google stores in the near future. Additional details forthcoming.</p>
+        </article>
+
+        <article class="experience__estimator" id="estimator">
+            <h1><a href="https://anningjohnson.com/">Anning-Johnson Construction</a></h1>
+            <h2>Estimator / Project Manager / Project Engineer</h2>
+            <ul>
+                <li>Estimated over $200 million in project material/labor cost from plan sets and specifications</li>
+                <li>Value engineered architectural and structural details to yield winning, yet profitable projects</li>
+                <li>Brainstormed, budgeted, and hosted client outings leading to future partnerships</li>
+                <li>Analyzed subcontractor bids, awarded contracts, tracked construction milestones</li>
+                <li>Reviewed and revised client contracts, negotiated changes in boilerplate and value</li>
+                <li>Won government/union market recovery/subsidy awards to gain competitive edge</li>
+                <li>Engineered and negotiated solutions to return delayed projects to schedule</li>
+                <li>Identified and priced plan set changes, tracked RFIs, negotiated additional payment</li>
+                <li>Utilized AutoCAD, BIM, Bluebeam, PlanGrid, On Center Quick Bid/On-Screen Takeoff to compile digital bids and project changes</li>
+                <li>Completed 100% of projects with greater than budgeted profit</li>
+                <li>Portfolio: <a href="https://www.hollandresidential.com/wa/seattle/kiara#section-1">Kiara Tower</a>,
+                    <a href="https://www.bxp.com/properties/madison-centre">Madison Centre</a>, Lululemon &amp;
+                    <a href="https://www.varch.com/seattle">UBS Offices</a>,
+                    <a href="https://www.bellevuedowntown.com/go/lincoln-square-south">Lincoln Square Tower</a></li>
+            </ul>
+        </article>
+
+        <article class="experience__carpenter" id="carpenter">
+            <h1><a href="https://anningjohnson.com/locations/seattle/">Anning-Johnson Construction</a></h1>
+            <h2>IT / Utility Lead / Field Carpenter</h2>
+            <ul>
+                <li>Installed and maintained project technological infrastructure on active construction sites</li>
+                <li>Directed and led team of 20+ utility carpenters through project task list</li>
+                <li>Inventoried, ordered, forecasted and received site equipment and materials</li>
+                <li>Coordinated composite inter-team project meetings with clients and outside contractors</li>
+            </ul>
+        </article>
+
+        <article class="experience__green" id="green">
+            <h1><a href="https://www.gotgreenseattle.org/">Got Green</a></h1>
+            <h2>Green Analyst</h2>
+            <ul>
+                <li>Collaborated with <a href="https://vanjones.net/">Van Jones</a> and the Washington State Legislature on behalf of a passed green jobs bill</li>
+                <li>Spoke at local high/tech schools and community colleges to promote green technology</li>
+                <li>Taught solar panel installation and home weatherization to college students</li>
+            </ul>
+        </article>
+    </section>
+
+    <!-- Gallery (swipe on phones). Images now load from your repo's /img folder directly. -->
+    <section class="services gallery" id="gallery">
+        <h1>Gallery</h1>
+        <div class="slider-wrapper">
+            <div class="slider">
+                <img id="slide-1" src="https://live.staticflickr.com/65535/54322139774_669cf4a935_z.jpg" alt="Congress" loading="lazy">
+                <img id="slide-2" src="https://live.staticflickr.com/65535/54321016042_542d0112e3_z.jpg" alt="With Van Jones" loading="lazy">
+                <img id="slide-3" src="https://live.staticflickr.com/65535/54321907546_ac1bba9c55_b.jpg" alt="Bellevue" loading="lazy">
+                <img id="slide-4" src="https://live.staticflickr.com/65535/54322136993_32206e9d9f_z.jpg" alt="Jones" loading="lazy">
+                <img id="slide-5" src="img/0C48800F-.jpg" alt="Measurements" loading="lazy">
+                <img id="slide-6" src="img/28943DD4-.jpg" alt="Under wraps" loading="lazy">
+                <img id="slide-7" src="img/4F7B9830-.png" alt="Survey" loading="lazy">
+                <img id="slide-8" src="img/8B28BD20-.png" alt="Dolly Parton" loading="lazy">
+                <img id="slide-9" src="img/A44174E3-.jpg" alt="NFL on NBC" loading="lazy">
+                <img id="slide-10" src="img/B76D7061-.png" alt="Original sign" loading="lazy">
+                <img id="slide-11" src="img/B8A0E143-.png" alt="AI render" loading="lazy">
+                <img id="slide-12" src="img/DC5810A2-.jpg" alt="Broken animatronic" loading="lazy">
+                <img id="slide-13" src="img/DE4E4116-.png" alt="Seven foot" loading="lazy">
+                <img id="slide-14" src="img/IMG_0108.jpg" alt="Top of the wheel" loading="lazy">
+            </div>
+            <div class="slider-nav" aria-label="Gallery slides">
+                <!-- dots are generated by script.js, one per image -->
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer__container">
+        <div class="footer__links" id="projects">
+            <div class="footer__link--items">
                 <h2>Favorite Projects</h2>
-                <a href="https://github.com/bighent3/LetterInventory"> Letter Inventory </a>
+                <a href="https://github.com/bighent3/LetterInventory">Letter Inventory</a>
                 <a href="https://github.com/bighent3/bnf">Backus-Naur Form</a>
                 <a href="https://github.com/bighent3/Hangman">Evil Hangman</a>
                 <a href="https://github.com/bighent3/AnagramSolver">Anagram Solver</a>
             </div>
             <div class="footer__link--items">
                 <h2>Web Apps / Sites</h2>
-                <a href="MannaPaint.github.io">In Progress</a>
+                <a href="https://bighent3.github.io/MannaPaint.github.io">In Progress</a>
                 <a href="https://savoreexperience.com/">Test</a>
                 <a href="https://github.com/bighent3/weatherLearningApp">Weather App</a>
-                <a href="https://github.com/jtn-devprojs/Speakeasy"> Speakeasy App </a>
+                <a href="https://github.com/jtn-devprojs/Speakeasy">Speakeasy App</a>
             </div>
             <div class="footer__link--items">
                 <h2>Web Apps / Sites</h2>
@@ -364,120 +335,36 @@
                 <a href="https://github.com/bighent3/miners">Miner's Landing</a>
                 <a href="https://bighent3.github.io/miners/">Practice Release</a>
             </div>
-        </div>
-        <div class="footer__link--wrapper">
             <div class="footer__link--items">
-                <h2>Quant / AI / ML         Projects</h2>
+                <h2>Quant / AI / ML Projects</h2>
                 <a href="https://github.com/bighent3/IMC25MT1">Round 1</a>
                 <a href="https://github.com/bighent3/FirstQuant">Graph</a>
-                <a href="/">/</a>
-                <a href="/">/</a>
             </div>
             <div class="footer__link--items">
                 <h2>Personal Projects</h2>
                 <a href="https://github.com/bighent3/ditto">Ditto</a>
                 <a href="https://github.com/bighent3/GrammarSolver">Grammar Solver</a>
                 <a href="https://github.com/bighent3/HuffmanTree">Huffman Tree</a>
-                <a href="https://github.com/bighent3/jsonSearchTree">JSON Search Tree </a>
+                <a href="https://github.com/bighent3/jsonSearchTree">JSON Search Tree</a>
             </div>
         </div>
-    </div>
-    <section class="social__media">
-        <div class="social__media--wrap">
-            <div class="footer__logo">
-                <a href="" id="footer__logo"></a>
-            </div> 
-            <p class="website__rights">Written in Javascript, CSS & HTML
-                <br>
+
+        <div class="social__media">
+            <p class="website__rights">Written in JavaScript, CSS &amp; HTML<br>
                 <a href="https://evelynmaephoto.com/">Photo Cred: Evelyn Mae Photography</a>
-                <br>
-                                <!-- Resume Download Link -->
-                <a href="Henton_Resume_QR.pdf" download>
-                <button>Download My Resume</button>
-                </a>
             </p>
-            <br>
-            <br>
-            <br>
-            <!-- <p><a href="https://evelynmaephoto.com/">Photo Cred: Evelyn Mae Photography</a></p> -->
-            <div class="social__icons"></div>
-                <a href="mailto:haileymarshall@gmail.com" class="social__icon--link" target=""_blank>
-                <i class="fa fa-envelope"></i>
-                </a>
-                <a href="https://www.facebook.com/henton.haileymarshall/" class="social__icon--link" target=""_blank>
-                <i class="fab fa-facebook"></i>
-                </a>
-                <a href="https://www.instagram.com/bighent3/" class="social__icon--link">
-                    <i class="fab fa-instagram"></i>
-                </a>
-                <a href="https://www.youtube.com/@BIGHent23" class="social__icon--link">
-                    <i class="fab fa-youtube"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/henton-hailey-marshall-b7452435/" class="social__icon--link">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://x.com/BIGHent3" class="social__icon--link">
-                <i class="fab fa-twitter"></i>
-                </a>
-                <a href="https://en.wikipedia.org/wiki/User:Mr._PresiHent" class="social__icon--link">
-                <i class="fab fa-wikipedia-w"></i>
-                </a>
-                <a href="https://github.com/bighent3" class="social__icon--link">
-                    <i class="fab fa-github"></i>
-                </a>
+            <a class="resume__btn" href="Henton_Resume_QR.pdf" download>Download My Resume</a>
+            <div class="social__icons">
+                <a href="mailto:haileymarshall@gmail.com" class="social__icon--link" aria-label="Email"><i class="fa fa-envelope"></i></a>
+                <a href="https://www.facebook.com/henton.haileymarshall/" class="social__icon--link" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/bighent3/" class="social__icon--link" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@BIGHent23" class="social__icon--link" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.linkedin.com/in/henton-hailey-marshall-b7452435/" class="social__icon--link" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://x.com/BIGHent3" class="social__icon--link" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fab fa-twitter"></i></a>
+                <a href="https://en.wikipedia.org/wiki/User:Mr._PresiHent" class="social__icon--link" target="_blank" rel="noopener" aria-label="Wikipedia"><i class="fab fa-wikipedia-w"></i></a>
+                <a href="https://github.com/bighent3" class="social__icon--link" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
         </div>
-    </section>
-</div>
-
-<!-- <script>
-let slideIndex = 0;
-showSlides();
-
-function showSlides() {
-  let i;
-  let slides = document.getElementsByClassName("slider");
-//   let dots = document.getElementsByClassName("dot");
-  for (i = 0; i < slides.length; i++) {
-    slides[i].style.display = "none";  
-  }
-  slideIndex++;
-  if (slideIndex > slides.length) {slideIndex = 1}    
-//   for (i = 0; i < dots.length; i++) {
-//     dots[i].className = dots[i].className.replace(" active", "");
-//   }
-  slides[slideIndex-1].style.display = "block";  
-  dots[slideIndex-1].className += " active";
-  setTimeout(showSlides, 2000); // Change image every 2 seconds pther options
-}
-</script> -->
-
-<script src="app.js"></script>
+    </footer>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
